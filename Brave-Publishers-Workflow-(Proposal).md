@@ -3,8 +3,6 @@
 
 In this document we propose a system for organization and workflow to be used in Brave Publishers development.
 
-### Definitions 
-
 #### Epic  
 The highest organizational unit of work, an `epic` represents a broad addition to the codebase. An `epic` is often requested by another team in the `Brave Organization`, and can be thought of as our implementation of a `Spec`. 
 * `Epics` are composed of several `issues`.
