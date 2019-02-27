@@ -5,8 +5,8 @@ In this document we propose a system for organization and workflow to be used in
 
 #### Epic  
 The highest organizational unit of work, an `epic` represents a broad addition to the codebase. 
-* `Epics` should be represented as a `master-issue` on GitHub, and use the `Epic` label.
 * `Epics` are composed of several `issues`.
+* `Epics` should be represented as a `master-issue` on GitHub, which lists its component `issues`.
 * `Epics` should also have an associated `milestone` which tracks all `issues` in the `epic`.
 * `Epics` should link to their associated `spec` and be approved (signed-off on) by the `Spec` stakeholder.
 *  Completion of all `issues` in an `epic` will complete the `epic`, `master-issue`, `milestone`, and `spec`.
