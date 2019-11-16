@@ -1,6 +1,6 @@
 ## Product Emails
 ### What's covered
-* - TOS changes
+- TOS changes
 ### Requirements
 * - Send from product@brave.com (Please verify)
 
