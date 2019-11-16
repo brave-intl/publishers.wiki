@@ -1,4 +1,6 @@
 ## Product Emails
+### Who gets emailed
+- Everyone in publishers
 ### What's covered
 - TOS changes
 ### Requirements & Checklist
@@ -7,6 +9,8 @@
 - [ ] Send test email to PR, engineering, design, and product. Get approval before sending.
 
 ## Marketing Emails
+### Who gets emailed
+- Everyone in publishers except for those unsubscribed
 ### What's covered
 - New Features (Please verify)
 ### Requirements
