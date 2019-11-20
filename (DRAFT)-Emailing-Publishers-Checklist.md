@@ -1,8 +1,9 @@
 ## Product Emails
 ### Who gets emailed
 - Everyone in publishers
-### What's covered
+### What constitutes a Product email?
 - TOS changes
+- 
 ### Requirements & Checklist
 - [ ] Send from product@brave.com (Please verify)
 - [ ] Valid template
@@ -11,8 +12,8 @@
 ## Marketing Emails
 ### Who gets emailed
 - Everyone in publishers except for those unsubscribed
-### What's covered
-- New Features (Please verify)
+### What constitutes a Marketing email?
+- Promotions 
 ### Requirements
 - [ ] Send from marketing@brave.com
 - [ ] Must be able to unsubscribe
