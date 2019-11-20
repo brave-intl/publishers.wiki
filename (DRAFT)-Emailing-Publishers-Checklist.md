@@ -3,7 +3,7 @@
 - Everyone in publishers
 ### What constitutes a Product email?
 - TOS changes
-- 
+- New Features
 ### Requirements & Checklist
 - [ ] Send from product@brave.com (Please verify)
 - [ ] Valid template
