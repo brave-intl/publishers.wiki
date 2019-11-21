@@ -20,6 +20,7 @@ Our creators consist of two large cohorts: Those who want to make $ off contribu
 ### What constitutes a Marketing email?
 - Promotions
 - New features
+- Advertises or promotes a commercial product or service, including content on a website operated for a commercial purpose.
 ### When **must** we send a marketing@ email?
 - Never. Marketing emails should be based on judgement call
 ### When should we send a marketing@ email?
